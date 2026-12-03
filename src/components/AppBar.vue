@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { VAppBar, VBtn } from 'vuetify/components'
+import logo from '../assets/Run4WardLogo.png'
 </script>
 
 <template>
@@ -7,12 +8,15 @@ import { VAppBar, VBtn } from 'vuetify/components'
     <v-btn
       class="brand"
       to="/"
-      color="#235439"
+      color="primary"
       variant="text"
       size="large"
       :active="false"
     >
-      Run4ward
+      <span class="brand-content">
+        <img :src="logo" alt="" width="36" height="36" class="brand-logo" />
+        <span>Run4ward</span>
+      </span>
     </v-btn>
   </v-app-bar>
 </template>
@@ -28,5 +32,15 @@ import { VAppBar, VBtn } from 'vuetify/components'
   font-weight: 700;
   letter-spacing: normal;
   text-transform: none;
+}
+
+.brand-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brand-logo {
+  object-fit: contain;
 }
 </style>

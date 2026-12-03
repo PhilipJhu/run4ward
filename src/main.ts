@@ -1,6 +1,7 @@
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import { createVuetify } from 'vuetify'
+import '@mdi/font/css/materialdesignicons.css'
 import 'vuetify/styles'
 
 import App from './App.vue'
@@ -15,7 +16,7 @@ const vuetify = createVuetify({
         colors: {
           primary: '#235439',
           'on-primary': '#ffffff',
-          background: '#f7faf6',
+          background: '#ffffff',
           'on-background': '#19211b',
           surface: '#f7faf6',
           'on-surface': '#19211b',

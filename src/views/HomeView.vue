@@ -127,14 +127,28 @@ const weeklyPlan = computed(() => {
         />
     </section>
 
+    <v-alert
+      class="my-4 "
+      variant="outlined"
+      color="primary"
+      density="compact"
+      :icon="false"
+      role="note"
+    >
+      Hinweis: Die Pläne sind allgemeine Orientierungshilfen und ersetzen keine ärztliche
+      Beratung. Lass dich bei Vorerkrankungen oder Beschwerden vorher ärztlich beraten. Das Training
+      erfolgt in Eigenverantwortung. Mehr dazu in den
+      <router-link to="/lizenz">Nutzungsbedingungen</router-link>.
+    </v-alert>
+
     <v-row>
         <v-col cols="12" md="8">
             <section class="mt-6" aria-labelledby="example-week-heading">
                 <h2 id="example-week-heading" class="mb-2">So sieht dein Wochenplan aus</h2>
 
-                <v-table>
+                <v-table class="rounded-xl overflow-hidden border">
                     <caption class="week-caption">
-                    {{ runningLevel }} · {{ runningGoal }} · {{ weeklyRuns }} Läufe pro Woche
+                    Auswahl: {{ runningLevel }} · {{ runningGoal }} · {{ weeklyRuns }} Läufe pro Woche
                     </caption>
                     <thead>
                     <tr>

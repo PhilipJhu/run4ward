@@ -1,30 +1,36 @@
 <script setup lang="ts">
 import { VCard, VCardText, VCardTitle, VTable } from 'vuetify/components'
+import soundMark from '../assets/run4ward-klangmarke.mp3'
+import logo from '../assets/Run4WardLogo.png'
 
 // Aufgabe 3: drei unterschiedliche Markenformen (Wort- + Wortbildmarke zählen als eine)
 const brands = [
   {
     form: 'Wortmarke',
     title: 'Run4ward',
-    description: '[Bedeutung des Namens: „Run“ + „forward“ – vorwärts laufen, Fortschritt im Training …]',
+    description: '„Run“ + „forward“ - Das Prinzip nach vorne zu schauen und immer einen Schritt nach dem anderen zu machen',
   },
   {
     form: 'Bildmarke',
-    title: '[Name des Logos]',
-    description: '[Beschreibung des Symbols, Form- und Farbwahl, Bedeutung …]',
+    title: 'Run4ward-Laufsymbol',
+    image: {
+      src: logo,
+      alt: 'Dunkelgrünes Symbol, das die Zahl 4 mit einem Laufschritt verbindet.',
+    },
+    description: 'Die Zahl 4, die mit der Silhouette eines Läufers verbunden wird',
   },
   {
-    form: '[Dritte Markenform, z. B. Klang-, Farb- oder Bewegungsmarke]',
-    title: '[Titel]',
-    description: '[Beschreibung und Bedeutung …]',
+    form: 'Klangmarke',
+    title: 'Run4ward-Klagmarke',
+    audio: soundMark,
+    description: 'Die Klangmarke besteht aus vier aufsteigenden Tönen. Die vier Töne stehen für die 4 in „Run4ward“ und die steigende Tonfolge steht für den Schritt nach vorne',
   },
 ]
 
 // Nizza-Klassifikation – vor der Abgabe mit der aktuellen Klassenliste abgleichen
 const niceClasses = [
-  { number: 9, description: '[Herunterladbare Software / Apps zur Trainingsplanung …]' },
-  { number: 41, description: '[Sportliche Ausbildung, Bereitstellung von Trainingsplänen …]' },
-  { number: 42, description: '[Software as a Service (SaaS) …]' },
+  { number: 41, description: 'Online-Trainingsprogramme für Freizeitläufer:innen.' },
+  { number: 42, description: 'WebApp / Im Browser nutzbare Software zur Planung von Lauftrainingseinheiten' },
 ]
 </script>
 
@@ -34,7 +40,23 @@ const niceClasses = [
 
     <h2 class="mt-8 mb-2">Wer wir sind</h2>
     <p>
-      [Kurzvorstellung: Einzelunternehmen mit Sitz in Wien, Gründer:in, Motivation hinter Run4ward …]
+      Ich bin früher viel ins Gym gegangen. Ich war damals so stark wie noch nie, aber beim Laufen musste ich schon vor dem ersten Kilometer stehen bleiben und nach Luft schnappen. 
+      Da hab ich mich gefragt: „Was bringt es mir, im Gym so stark zu sein, wenn ich keinen Kilometer am Stück laufen kann?“
+    </p>
+
+    <p>
+      So bin ich zum Laufen gekommen. Mittlerweile ist es ein Hobby und ein fixer Teil meiner Woche. Mit Run4ward möchte ich anderen den Einstieg erleichtern. 
+      Die Web-App ist im Rahmen eines Uni-Projekts entstanden. Dahinter steht ein fiktives Einzelunternehmen mit Sitz in Wien, wo ich als Einzelunternehmer das Projekt leite.
+    </p>
+
+    <p>
+      Wenn du mit dem Laufen anfangen willst oder dir mehr Struktur für deine Läufe wünschst, kannst du in Run4ward dein Laufniveau, dein Ziel und die Anzahl deiner Läufe pro Woche auswählen. 
+      Die App zeigt dir dazu eine passende Wochenvorlage. So weißt du, an welchen Tagen du laufen kannst, welche Einheit dran ist und wie lange sie dauert. Damit wird dir 
+      der schwierige Start erleichtert und somit kannst du deine Laufkrarriere starten. 
+    </p>
+
+    <p>
+      Run forward!
     </p>
 
     <h2 class="mt-8 mb-4">Unsere Marken</h2>
@@ -42,7 +64,21 @@ const niceClasses = [
       <v-card v-for="brand in brands" :key="brand.form" variant="outlined">
         <v-card-title tag="h3">{{ brand.form }}</v-card-title>
         <v-card-text>
-          <!-- TODO: Markendarstellung (Logo als <img> mit alt-Text, Audio mit <audio controls> …) -->
+          <img
+            v-if="brand.image"
+            :src="brand.image.src"
+            :alt="brand.image.alt"
+            class="brand-image mb-3"
+          />
+          <audio
+            v-if="brand.audio"
+            :src="brand.audio"
+            controls
+            preload="none"
+            aria-label="Run4ward-Klangmarke"
+            class="mb-3"
+            style="max-width: 100%"
+          ></audio>
           <p class="font-weight-bold mb-2">{{ brand.title }}</p>
           <p>{{ brand.description }}</p>
         </v-card-text>
@@ -50,7 +86,7 @@ const niceClasses = [
     </div>
 
     <h2 class="mt-8 mb-2">Nizza-Klassen</h2>
-    <p class="mb-4">Unsere Marken sind für folgende Klassen der Nizza-Klassifikation vorgesehen:</p>
+    <p class="mb-4">Run4ward-Marken sind für folgende Klassen der Nizza-Klassifikation vorgesehen:</p>
     <v-table>
       <caption class="sr-only">Zuordnung der Marken zu Nizza-Klassen</caption>
       <thead>
@@ -67,11 +103,11 @@ const niceClasses = [
       </tbody>
     </v-table>
 
-    <h2 class="mt-8 mb-2">Markenrecherche</h2>
+    <!-- <h2 class="mt-8 mb-2">Markenrecherche</h2>
     <p>
       [Dokumentation der Recherche: verwendete Datenbanken (EUIPO eSearch, TMview, Madrid Monitor),
       Suchbegriffe, Ergebnisse und Begründung, warum keine Markenrechte verletzt werden …]
-    </p>
+    </p> -->
   </div>
 </template>
 
@@ -89,5 +125,13 @@ const niceClasses = [
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+.brand-image {
+  display: block;
+  width: 9rem;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
 }
 </style>

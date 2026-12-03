@@ -1,16 +1,15 @@
 <script setup lang="ts">
 // Angaben gemäß § 5 ECG, § 14 UGB und § 24/§ 25 MedienG – Platzhalter ersetzen
 const imprint = [
-  { label: 'Medieninhaber und Diensteanbieter', value: '[Vorname Nachname], Run4ward' },
+  { label: 'Medieninhaber und Diensteanbieter', value: 'Max Mustermann, Run4ward' },
   { label: 'Rechtsform', value: 'Einzelunternehmen' },
-  { label: 'Unternehmensgegenstand', value: '[Vertrieb von Software / Web-Apps zur Trainingsplanung]' },
-  { label: 'Anschrift', value: '[Straße Nr., PLZ] Wien, Österreich' },
-  { label: 'E-Mail', value: '[kontakt@beispiel.at]' },
-  { label: 'Telefon', value: '[+43 …]' },
-  { label: 'UID-Nummer', value: '[falls vorhanden – sonst Zeile entfernen]' },
-  { label: 'Gewerbebehörde', value: '[Magistratisches Bezirksamt für den … Bezirk]' },
-  { label: 'Mitgliedschaft', value: '[Wirtschaftskammer Wien, Fachgruppe …]' },
-  { label: 'Anwendbare Rechtsvorschriften', value: '[Gewerbeordnung (GewO), abrufbar unter www.ris.bka.gv.at]' },
+  { label: 'Unternehmensgegenstand', value: 'Vertrieb von Software / Web-Apps zur Trainingsplanung' },
+  { label: 'Anschrift', value: 'Max Mustermann Straße 12, 1210 Wien, Österreich' },
+  { label: 'E-Mail', value: 'max.mustermann@beispielexample.com' },
+  { label: 'Telefon', value: '+43 7771234567' },
+  { label: 'Gewerbebehörde', value: 'Magistratisches Bezirksamt für den 21 Bezirk' },
+  { label: 'Mitgliedschaft', value: 'Wirtschaftskammer Wien, Fachgruppe Unternehmensberatung, Buchhaltung und Informationstechnologie (UBIT)' },
+  { label: 'Anwendbare Rechtsvorschriften', value: 'Gewerbeordnung (GewO), abrufbar unter www.ris.bka.gv.at' },
 ]
 </script>
 
