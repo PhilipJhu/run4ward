@@ -7,7 +7,7 @@ import vuetify from 'vite-plugin-vuetify'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: 'https://github.com/PhilipJhu/run4ward',
+  base: '/run4ward/',
   plugins: [
     vue(),
     vuetify({ autoImport: true }),
