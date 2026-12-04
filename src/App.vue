@@ -3,6 +3,7 @@ import { RouterView } from 'vue-router'
 import { VApp, VContainer, VMain } from 'vuetify/components'
 import AppBar from './components/AppBar.vue'
 import AppFooter from './components/AppFooter.vue'
+import CookieBanner from './components/CookieBanner.vue'
 
 // Fokus direkt setzen statt über den Hash zu navigieren –
 // funktioniert so auch mit createWebHashHistory (z. B. GitHub Pages).
@@ -24,6 +25,8 @@ function skipToMain() {
         <router-view />
       </v-container>
     </v-main>
+
+    <cookie-banner />
 
     <app-footer />
   </v-app>
