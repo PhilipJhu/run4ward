@@ -110,6 +110,7 @@ const weeklyPlan = computed(() => {
             :items="runningLevels"
             label="Laufniveau"
             variant="outlined"
+            class="planner-select"
         />
 
         <v-select
@@ -117,6 +118,7 @@ const weeklyPlan = computed(() => {
             :items="runningGoals"
             label="Laufziel"
             variant="outlined"
+            class="planner-select"
         />
 
         <v-select
@@ -124,6 +126,7 @@ const weeklyPlan = computed(() => {
             :items="weeklyRunOptions"
             label="Läufe pro Woche"
             variant="outlined"
+            class="planner-select"
         />
     </section>
 
@@ -218,5 +221,10 @@ const weeklyPlan = computed(() => {
 .photo-credit a {
   color: rgb(var(--v-theme-primary));
   text-underline-offset: 0.15em;
+}
+
+.planner-select :deep(.v-field-label) {
+  color: rgb(var(--v-theme-on-surface));
+  opacity: 1;
 }
 </style>

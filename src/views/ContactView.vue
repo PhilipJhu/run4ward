@@ -45,6 +45,7 @@ async function submit(event: Promise<{ valid: boolean }>) {
         autocomplete="name"
         :rules="[required]"
         required
+        class="planner-text-field"
       />
       <v-text-field
         v-model="email"
@@ -53,12 +54,14 @@ async function submit(event: Promise<{ valid: boolean }>) {
         autocomplete="email"
         :rules="[required, validEmail]"
         required
+        class="planner-text-field"
       />
       <v-textarea
         v-model="message"
         label="Nachricht"
         :rules="[required]"
         required
+        class="planner-text-field"
       />
       <p class="mb-4 text-body-2">
         Informationen zur Verarbeitung deiner Daten findest du in der
@@ -76,5 +79,9 @@ async function submit(event: Promise<{ valid: boolean }>) {
 
 .text-body-2 {
   font-family: inherit;
+}
+.planner-text-field :deep(.v-field-label) {
+  color: rgb(var(--v-theme-on-surface));
+  opacity: 1;
 }
 </style>
