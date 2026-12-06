@@ -56,15 +56,15 @@ const weeklyPlan = computed(() => {
       minutes: baseMinutes,
     },
     varied: {
-      type: isBeginner ? 'Kurzer Lauf-Geh-Wechsel' : 'Lauf mit moderaten Tempowechseln',
+      type: isBeginner ? 'Kurzer Lauf mit Gehpausen' : 'Lauf mit moderaten Tempowechseln',
       minutes: baseMinutes - 5,
     },
     recovery: {
-      type: isBeginner ? 'Sehr lockerer Lauf-Geh-Wechsel' : 'Kurzer Erholungslauf',
+      type: isBeginner ? 'Sehr lockerer Lauf mit Gehpausen' : 'Kurzer Erholungslauf',
       minutes: baseMinutes - 10,
     },
     long: {
-      type: isBeginner ? 'Längerer Lauf-Geh-Wechsel' : 'Langer, lockerer Dauerlauf',
+      type: isBeginner ? 'Längerer Lauf mit Gehpausen' : 'Langer, lockerer Dauerlauf',
       minutes: baseMinutes + sundayExtra,
     },
   }
