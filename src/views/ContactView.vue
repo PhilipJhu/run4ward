@@ -28,7 +28,7 @@ async function submit(event: Promise<{ valid: boolean }>) {
     <h1 class="mb-4">Kontakt</h1>
     <p class="mb-6">
       Du hast Fragen zu Run4ward? Schreib uns über das Formular oder per E-Mail an
-      <a href="mailto:[kontakt@beispiel.at]">[max.mustermann@beispielgmail.com]</a>.
+      <a href="mailto:[kontakt@beispiel.at]">support@run4ward.example</a>.
     </p>
 
     <!-- aria-live, damit Screenreader die Bestätigung ansagen -->

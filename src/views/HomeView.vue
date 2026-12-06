@@ -4,16 +4,16 @@ import marathonPhoto from '../assets/ljubljana-marathon.jpg'
 
 const testAccessActive = ref(false)
 
-const runningLevels = ['Einstieg', 'Regelmäßig aktiv', 'Fortgeschritten']
+const runningLevels = ['Einsteiger', 'Regelmäßig aktiv', 'Fortgeschritten']
 const runningGoals = ['Ausdauer verbessern', 'Erste 5 km am Stück', '10-km-Lauf', 'Halbmarathon']
 const weeklyRunOptions = [2, 3, 4]
 
-const runningLevel = ref('Einstieg')
+const runningLevel = ref('Einsteiger')
 const runningGoal = ref('Ausdauer verbessern')
 const weeklyRuns = ref(2)
 
 const minutesByLevel: Record<string, number> = {
-  Einstieg: 20,
+  Einsteiger: 20,
   'Regelmäßig aktiv': 30,
   Fortgeschritten: 40,
 }
@@ -48,7 +48,7 @@ const sessionsByRunCount: Record<number, { day: string; kind: SessionKind }[]> =
 const weeklyPlan = computed(() => {
   const baseMinutes = minutesByLevel[runningLevel.value] ?? 20
   const sundayExtra = sundayExtraByGoal[runningGoal.value] ?? 5
-  const isBeginner = runningLevel.value === 'Einstieg'
+  const isBeginner = runningLevel.value === 'Einsteiger'
 
   const detailsByKind = {
     easy: {
@@ -144,62 +144,77 @@ const weeklyPlan = computed(() => {
       <router-link to="/lizenz">Nutzungsbedingungen</router-link>.
     </v-alert>
 
-    <v-row>
-        <v-col cols="12" md="8">
-            <section class="mt-6" aria-labelledby="example-week-heading">
-                <h2 id="example-week-heading" class="mb-2">So sieht dein Wochenplan aus</h2>
+    <div class="mt-8">
+  <h2 id="example-week-heading" class="mb-4">
+    So sieht dein Wochenplan aus
+  </h2>
 
-                <v-table class="rounded-xl overflow-hidden border">
-                    <caption class="week-caption">
-                    Auswahl: {{ runningLevel }} · {{ runningGoal }} · {{ weeklyRuns }} Läufe pro Woche
-                    </caption>
-                    <thead>
-                    <tr>
-                        <th scope="col">Tag</th>
-                        <th scope="col">Laufart</th>
-                        <th scope="col">Dauer</th>
-                    </tr>
-                    </thead>
-                    <tbody>
-                    <tr v-for="run in weeklyPlan" :key="run.day">
-                        <th scope="row">{{ run.day }}</th>
-                        <td>{{ run.type }}</td>
-                        <td>{{ run.minutes }} Min.</td>
-                    </tr>
-                    </tbody>
-                </v-table>
-            </section>
-        </v-col>
+  <v-row>
+    <v-col cols="12" md="8">
+      <section aria-labelledby="example-week-heading">
+        <v-table class="rounded-xl overflow-hidden border">
+          <caption class="week-caption">
+            Auswahl: {{ runningLevel }} · {{ runningGoal }} ·
+            {{ weeklyRuns }} Läufe pro Woche
+          </caption>
 
-        <v-col cols="12" md="4">
-            <v-card class="mt-6" variant="flat" color="surface-container" max-width="32rem" rounded="xl">
-            <v-card-title tag="h2" class="pb-1 mb-0">Dein Zugang</v-card-title>
-            <v-card-text>
-                <p class="price mb-2 mt-0">19,90 € einmalig</p>
-                <p>12 Monate persönlicher Zugang ab Freischaltung, ohne automatische Verlängerung.</p>
+          <thead>
+            <tr>
+              <th scope="col">Tag</th>
+              <th scope="col">Laufart</th>
+              <th scope="col">Dauer</th>
+            </tr>
+          </thead>
 
-                <v-btn
-                    class="mt-4"
-                    color="primary"
-                    variant="flat"
-                    type="button"
-                    :aria-disabled="testAccessActive"
-                    @click="testAccessActive = true"
-                    >
-                    Testkauf simulieren
-                </v-btn>
+          <tbody>
+            <tr v-for="run in weeklyPlan" :key="run.day">
+              <th scope="row">{{ run.day }}</th>
+              <td>{{ run.type }}</td>
+              <td>{{ run.minutes }} Min.</td>
+            </tr>
+          </tbody>
+        </v-table>
+      </section>
+    </v-col>
 
-                <p class="mt-3" role="status">
-                    {{
-                        testAccessActive
-                        ? 'Dein Testzugang ist freigeschaltet.'
-                        : 'Der Kauf wird simuliert. Es wird kein Geld abgebucht.'
-                    }}
-                </p>
-            </v-card-text>
-            </v-card>
-        </v-col>
-    </v-row>
+    <v-col cols="12" md="4">
+      <v-card
+        variant="flat"
+        color="surface-container"
+        max-width="32rem"
+        rounded="xl"
+      >
+        <v-card-title tag="h2" class="pb-1 mb-0">
+          Dein Zugang
+        </v-card-title>
+
+        <v-card-text>
+          <p class="price mb-2 mt-0">19,90 € einmalig</p>
+          <p>12 Monate persönlicher Zugang ab Freischaltung, ohne automatische Verlängerung.</p>
+
+          <v-btn
+            class="mt-4"
+            color="primary"
+            variant="flat"
+            type="button"
+            :aria-disabled="testAccessActive"
+            @click="testAccessActive = true"
+          >
+            Testkauf simulieren
+          </v-btn>
+
+          <p class="mt-3" role="status">
+            {{
+              testAccessActive
+                ? 'Dein Testzugang ist freigeschaltet. Dies ist nur ein Demo-Beispiel.'
+                : 'Der Kauf wird simuliert. Es wird kein Geld abgebucht.'
+            }}
+          </p>
+        </v-card-text>
+      </v-card>
+    </v-col>
+  </v-row>
+</div>
   </div>
 </template>
 

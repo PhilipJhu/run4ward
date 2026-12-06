@@ -40,13 +40,13 @@ const niceClasses = [
 
     <h2 class="mt-8 mb-2">Wer wir sind</h2>
     <p>
-      Ich bin früher viel ins Gym gegangen. Ich war damals so stark wie noch nie, aber beim Laufen musste ich schon vor dem ersten Kilometer stehen bleiben und nach Luft schnappen. 
-      Da hab ich mich gefragt: „Was bringt es mir, im Gym so stark zu sein, wenn ich keinen Kilometer am Stück laufen kann?“
+      Ich bin früher oft in das Fitnessstudio gegangen. Ich war damals so stark wie noch nie, aber Cardio war früher nie auf meinem Trainingsplan. Das hat dazu geführt, dass ich nie einen Kilometer frei
+      Laufen konnte, ohne dabei immer wieder nach Luft schnappen zu müssen. Dann habe ich mich gefragt: „Was bringt es mir, im Gym so stark zu sein, wenn ich keinen Kilometer am Stück laufen kann?“
     </p>
 
     <p>
-      So bin ich zum Laufen gekommen. Mittlerweile ist es ein Hobby und ein fixer Teil meiner Woche. Mit Run4ward möchte ich anderen den Einstieg erleichtern. 
-      Die Web-App ist im Rahmen eines Uni-Projekts entstanden. Dahinter steht ein fiktives Einzelunternehmen mit Sitz in Wien, wo ich als Einzelunternehmer das Projekt leite.
+      So bin ich zum Laufen gekommen. Mittlerweile ist es ein Hobby und ein fixer Teil meiner Woche. 
+      Mit Run4ward möchte ich anderen den Einstieg erleichtern und gemeinsam den ersten Schritt wagen. Die Web-App ist im Rahmen eines Uni-Projekts entstanden. Dahinter steht ein fiktives Einzelunternehmen mit Sitz in Wien, wo ich als Einzelunternehmer das Projekt leite.
     </p>
 
     <p>

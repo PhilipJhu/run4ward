@@ -38,7 +38,7 @@ const duration = '12 Monate'
       <li>Alle Urheberrechte an Software, Trainingsvorlagen, Texten und Design verbleiben bei Run4ward. </li>
       <li>Ebenfalls gilt dies für Markenrechte für den Namen Run4ward, das Laufsymbol und an der Klangmarke verbleiben bei Run4ward. </li>
       <li>Daraus folgt ein Verbot: Es ist untersagt, die Web-App und ihre Inhalt weiterzugeben, weiterzuverkaufen oder zuvervielfältigen.</li>
-      <li>Es ist auch untersagt den Quellcode zurückzuentwickeln (Reverse Engineering), soweit es das Gesetz nicht ausdrücklich erlaubt.</li>
+      <li>Es ist auch untersagt den Quellcode zurückzuentwickeln (Reverse Engineering).</li>
       <li>Das Recht zur Weiterentwicklung und Änderung der App verbleibt bei Run4ward, solange der Funktionsumfang erhalten bleibt.</li>
     </ul>
 

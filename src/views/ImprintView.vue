@@ -1,13 +1,13 @@
 <script setup lang="ts">
 // Angaben gemäß § 5 ECG, § 14 UGB und § 24/§ 25 MedienG – Platzhalter ersetzen
 const imprint = [
-  { label: 'Medieninhaber und Diensteanbieter', value: 'Max Mustermann, Run4ward' },
+  { label: 'Medieninhaber und Diensteanbieter', value: 'Philip Jhu, Run4ward' },
   { label: 'Rechtsform', value: 'Einzelunternehmen' },
   { label: 'Unternehmensgegenstand', value: 'Vertrieb von Software / Web-Apps zur Trainingsplanung' },
-  { label: 'Anschrift', value: 'Max Mustermann Straße 12, 1210 Wien, Österreich' },
-  { label: 'E-Mail', value: 'max.mustermann@beispielexample.com' },
+  { label: 'Anschrift', value: 'Musterstraße 12, 1210 Wien, Österreich' },
+  { label: 'E-Mail', value: 'support@run4ward.example' },
   { label: 'Telefon', value: '+43 7771234567' },
-  { label: 'Gewerbebehörde', value: 'Magistratisches Bezirksamt für den 21 Bezirk' },
+  { label: 'Gewerbebehörde', value: 'Magistratisches Bezirksamt für den 21. Bezirk' },
   { label: 'Mitgliedschaft', value: 'Wirtschaftskammer Wien, Fachgruppe Unternehmensberatung, Buchhaltung und Informationstechnologie (UBIT)' },
   { label: 'Anwendbare Rechtsvorschriften', value: 'Gewerbeordnung (GewO), abrufbar unter www.ris.bka.gv.at' },
 ]
@@ -25,9 +25,15 @@ const imprint = [
     </dl>
 
     <h2 class="mt-8 mb-2">Offenlegung gemäß § 25 MedienG</h2>
-    <p>
-      [Grundlegende Richtung: Information über das Angebot von Run4ward und Vertrieb der Web-App …]
-    </p>
+    <ul class="pl-6">
+      <li><strong>Medieninhaber:</strong> Philip Jhu, Run4ward</li>
+      <li><strong>Unternehmensgegenstand:</strong> Vertrieb von Software und Web-Apps zur Trainingsplanung</li>
+      <li><strong>Sitz:</strong> Wien</li>
+      <li>
+        <strong>Grundlegende Richtung:</strong> Information über das Angebot von Run4ward
+        und Förderung des Absatzes der Web-App
+      </li>
+    </ul>
 
     <h2 class="mt-8 mb-2">Hinweis</h2>
     <p>

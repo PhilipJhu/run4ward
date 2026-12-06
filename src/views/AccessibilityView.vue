@@ -12,7 +12,7 @@ import { RouterLink } from 'vue-router'
       Dabei wird die Konformitätsstufe AA herangenommen. 
       </p>
 
-    <h2 class="mt-8 mb-2">Wie wird auf Barrierefreiheit überprüft?</h2>
+    <h2 class="mt-8 mb-2">Prüfung der Barrierefreiheit</h2>
     <p>
       Die Barrierefreiheit wurde am 04.12.2026 geprüft. Folgende Methoden wurden hierbei verwendet: 
     </p>
@@ -29,14 +29,14 @@ import { RouterLink } from 'vue-router'
     <p>
       Falls Barrieren gefunden wurden sind, melden Sie uns diese über die
       <router-link to="/kontakt">Kontaktseite</router-link>
-      oder per E-Mail an <a href="mailto:[max.mustermann@beispielexample.com]">max.mustermann@beispielexample.com</a>.
+      oder per E-Mail an <a href="mailto:support@run4ward.example">support@run4ward.example</a>.
       Wir bemühen uns Ihre Anliegen schnellstens zu bearbeiten.
     </p>
 
-    <h2 class="mt-8 mb-2">Durchsetzungsverfahren</h2>
+    <!-- <h2 class="mt-8 mb-2">Durchsetzungsverfahren</h2>
     <p>
       [Zuständige Marktüberwachungsbehörde nach dem Barrierefreiheitsgesetz (BaFG) –
       vor der Abgabe prüfen und mit Kontaktdaten ergänzen …]
-    </p>
+    </p> -->
   </div>
 </template>

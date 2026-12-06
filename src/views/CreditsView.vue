@@ -5,42 +5,41 @@ import { VTable } from 'vuetify/components'
 const media = [
   {
     type: 'Schriftart',
-    title: 'System-Schrift (system-ui)',
-    author: 'Betriebssystem der Nutzer:innen',
-    source: '–',
-    license: 'Keine Einbindung, wird lokal vom Gerät geladen',
+    title: 'Roboto (400, 500, 700)',
+    author: 'The Roboto Project Authors',
+    source: 'npm-Paket @fontsource/roboto, Version 5.3.0',
+    license: 'SIL Open Font License 1.1',
     changes: '–',
   },
   {
-    type: 'Bild',
-    title: '[Titel]',
-    author: '[Urheber:in]',
-    source: '[URL, z. B. Wikimedia Commons]',
-    license: '[z. B. CC BY 4.0]',
+    type: 'Laufsymbol (Bildmarke)',
+    title: 'Run4ward Symbol',
+    author: 'Philip Jhu',
+    source: 'Eigene Erstellung',
+    license: '© Run4ward, alle Rechte vorbehalten',
+  },
+  {
+    type: 'Klangmarke',
+    title: 'Run4ward Klangmarke',
+    author: 'Philip Jhu',
+    source: 'Eigene Erstellung',
+    license: '© Run4ward, alle Rechte vorbehalten',
     changes: '[zugeschnitten / keine]',
-  },
-  {
-    type: 'Video',
-    title: '[Titel]',
-    author: '[Urheber:in]',
-    source: '[URL]',
-    license: '[Lizenz]',
-    changes: '[…]',
-  },
-  {
-    type: 'Sound',
-    title: '[Titel]',
-    author: '[Urheber:in]',
-    source: '[URL]',
-    license: '[Lizenz]',
-    changes: '[…]',
   },
   {
     type: 'Text',
     title: 'Alle Texte dieser Website',
-    author: '[Vorname Nachname]',
+    author: 'Philip Jhu',
     source: 'Eigene Erstellung',
     license: '© Run4ward, alle Rechte vorbehalten',
+    changes: '–',
+  },
+  {
+    type: 'Foto',
+    title: 'Human running gait – terminal swing to heel strike (2024 Ljubljana Marathon)',
+    author: 'Petar Milošević',
+    source: 'Wikimedia Commons URL: https://commons.wikimedia.org/wiki/File:Human_running_gait_-_terminal_swing_to_heel_strike_(runner_with_Asics_Metaspeed_Edge_Paris_-_2024_Ljubljana_Marathon).jpg',
+    license: 'CC BY-SA 4.0',
     changes: '–',
   },
 ]
@@ -57,7 +56,7 @@ const media = [
     <!-- Wrapper ermöglicht horizontales Scrollen der Tabelle auf schmalen Bildschirmen -->
     <div class="table-scroll" tabindex="0" role="region" aria-labelledby="credits-caption">
       <v-table>
-        <caption id="credits-caption" class="text-start mb-2">Verwendete Medien</caption>
+        <caption id="credits-caption" class="text-start ma-4">Verwendete Medien</caption>
         <thead>
           <tr>
             <th scope="col">Art</th>
@@ -65,7 +64,7 @@ const media = [
             <th scope="col">Urheber:in</th>
             <th scope="col">Quelle</th>
             <th scope="col">Lizenz</th>
-            <th scope="col">Änderungen</th>
+
           </tr>
         </thead>
         <tbody>
@@ -75,7 +74,7 @@ const media = [
             <td>{{ item.author }}</td>
             <td>{{ item.source }}</td>
             <td>{{ item.license }}</td>
-            <td>{{ item.changes }}</td>
+
           </tr>
         </tbody>
       </v-table>

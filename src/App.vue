@@ -34,7 +34,7 @@ function skipToMain() {
 
 <style>
 .v-application {
-  font-family: system-ui, sans-serif;
+  font-family: 'Roboto', system-ui, sans-serif;
   line-height: 1.5;
 }
 
@@ -49,7 +49,7 @@ function skipToMain() {
 }
 
 .page-content {
-  max-width: 70rem;
+  max-width: 90rem;
   padding: clamp(1rem, 4vw, 3rem);
 }
 
